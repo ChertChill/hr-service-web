@@ -19,7 +19,7 @@ git clone https://github.com/ChertChill/hr-service.git
 git clone https://github.com/ChertChill/hr-service-web.git
 ```
 
-В первом терминале запустите базу и сервис:
+**В первом терминале** запустите базу и сервис:
 
 ```bash
 cd hr-service
@@ -28,7 +28,7 @@ mvn clean package
 java -jar target/hr-service-1.0.0.jar
 ```
 
-Во втором терминале запустите сайт:
+**Во втором терминале** запустите сайт:
 
 ```bash
 cd hr-service-web
