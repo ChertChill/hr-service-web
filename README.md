@@ -1,7 +1,7 @@
 # Пульс найма — веб-интерфейс Team13 Hiring Service
 
 Отдельный веб-интерфейс для учебного сервиса
-[Team13 Hiring Service](https://github.com/ChertChill/hr-service). Показывает
+[**Team13 Hiring Service**](https://github.com/grvinokursky/hr-service). Показывает
 вакансии, кандидатов, кандидатуры, аналитику, проверки и все маршруты API.
 Запросы и исходные ответы доступны в журнале сайта.
 
